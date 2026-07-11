@@ -1,0 +1,8 @@
+The objective with PLS is to select a model with the appropriate number of components that has good predictive ability. By default, leave-one-out cross-validation will be performed. No cross-validation is done if there is missing data or if there are less than 10 observations. When a number of components is specified, cross-validation results are calculated for each component.
+<br><br>
+When using PLS, select a model with the smallest number of components that explain a sufficient amount of variability in the predictors and the responses. To determine the number of components that is best for your data, we present several key metrics: Predicted Residual Error Sum of Squares (PRESS), Residual Sum of Squares (RSS), Q<sup>2</sup> (Cross-validated R<sup>2</sup>), and Q<sup>2</sup> Cumulative.
+<br><br>
+<b>Key Considerations:<br></b>
+<b>Negative Q<sup>2</sup>:</b> Indicates that the model is overfitting or the components are not predicting better than a simple mean.<br>
+<b>Optimal Components:</b> The best model is typically the one with the highest Q<sup>2</sup> cumulative, or the point where adding another component does not substantially increase Q<sup>2</sup>.<br>
+<b>Q<sup>2</sup> vs R<sup>2</sup>:</b> Adding more variables always increases R<sup>2</sup>, but Q<sup>2</sup> will decrease if the added variables are not truly predictive (i.e., only fitting noise).<br>

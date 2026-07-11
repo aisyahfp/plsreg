@@ -1,0 +1,1 @@
+Circle of correlation plots predictor (X) and response (Y) variables based on their correlations between the variables and the first two PLS components. If vectors pointing in the same direction are positively correlated, opposite directions are negatively correlated, and orthogonal vectors are uncorrelated.

@@ -1,0 +1,1 @@
+Variable Importance in Projection (VIP) in PLS regression measures a predictor variable's influence on the model, highlighting its contribution to predicting the response. VIP scores > 1 are typically deemed important, while scores < 0.8 or 1 are often used for variable exclusion.

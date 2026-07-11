@@ -1,0 +1,12 @@
+name: pls-regression
+title: pls-regression
+username: bioinformatics-imeri
+account: bioinformatics-imeri
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16578686
+bundleId: 11611404
+url: https://bioinformatics-imeri.shinyapps.io/pls-regression/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

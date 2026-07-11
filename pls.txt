@@ -1,0 +1,4 @@
+A partial least squares (PLS) regression platform for integrating biological/clinical responses with omics data.
+<br><br>
+
+For convenience, all input data will automatically be scaled to standardized values (mean = 0, variance = 1).

@@ -1,0 +1,1 @@
+The response plot is a scatterplot of the predicted responses versus the actual responses. When examining this plot, look for the pattern of the scatterplot. A nonlinear pattern in the points indicates the model may not fit or predict data well. A model with excellent predictive capability usually has a slope of 1 and intersects the y-axis at 0.

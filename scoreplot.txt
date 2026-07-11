@@ -1,0 +1,5 @@
+The score plot is a scatterplot of each observation's distance by projecting observations to the first two PLS components. If the first two components explain most of the variance in the predictors, then the configuration of the points on this plot closely reflects the original multidimensional configuration of your data.<br><br>
+
+When examining this plot, look for the following things:<br>
+<b>Leverage points:</b> Points that lie far from the majority of points on the plot may be leverage points and could have a significant effect on the results.<br>
+<b>Clusters:</b> Points that group together may indicate two or more separate distributions in your data, which may be described better by different models.
